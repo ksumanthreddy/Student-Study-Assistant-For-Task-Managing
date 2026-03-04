@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Planner</title>
+<link rel="icon" href="icon.png" type="image/x-icon">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpeg" alt="Study Planner Banner" height="5%" width="5%">
+    <span id="title">GapGenie Study Planner</span>
+</header>
+
+<div class="buttons">
+    <button id="addtask">Add Task</button>
+    <button id="deleteat">Delete All Tasks</button>
+    <button id="deletect">Delete Completed Tasks</button>
+    <button id="about">About Me</button>
+</div>
+<div id="taskForm" class="form">
+  <input type="text" id="taskInput" placeholder="Enter Task">
+  <input type="datetime-local" placeholder="deadline time" id="deadlineInput">
+  <button id="addBtn">Add</button>
+  <button id="cancelBtn">Cancel</button>
+</div>
+<div class="tasks">
+    <h2 id="taskh">All Tasks</h2>
+    <table class="tasktable">
+      <tr>
+        <th colspan="2">Completed Tasks</th>
+        <th colspan="2">Pending Tasks</th>
+      </tr>
+      <tr>
+        <th>Task</th>
+        <th>Deadline</th>
+        <th>Task</th>
+        <th>Deadline</th>
+      </tr>
+    </table>
+</div>
+<div id="aboutBox" class="aboutBox">
+<h2>About Me</h2>
+<p>Name: Sumanth</p>
+<p>Project: GapGenie Study Planner</p>
+<p>Purpose: Study planner for managing tasks and deadlines.</p>
+<p>Technologies Used: HTML, CSS, JavaScript</p>
+<button id="closeAbout">Close</button>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>

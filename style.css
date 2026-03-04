@@ -1,0 +1,122 @@
+body{ 
+    background-color: rgba(117, 107, 18, 0.367); 
+}
+
+header{ 
+    display:flex; 
+    align-items:center; 
+    background-color: rgb(95, 139, 139); 
+    padding:10px 20px; 
+}
+
+#title{ 
+    font-size:70px; 
+    font-weight:bold; 
+    margin-left:300px; 
+    color:#2f2c0a; 
+}
+
+.buttons{ 
+    display:flex; 
+    gap:15px; 
+}
+
+button{ 
+    padding:10px 140px; 
+    border:none; 
+    background-color:#f1df1a; 
+    font-weight:bold; 
+    cursor:pointer; 
+    border-radius:5px; 
+}
+
+button:hover{ 
+    background-color:#ffd900; 
+}
+
+.tasks{
+    margin:20px;
+}
+
+#taskh{
+    font-size:35px;
+    color:#240a45;
+    text-align:center;
+    padding:10px;
+    background-color:#7856d6;
+    border-radius:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th, td{
+    border:2px solid black;
+    padding:10px;
+    text-align:center;
+}
+
+th:nth-child(1), td:nth-child(1){
+    width:35%;
+}
+
+th:nth-child(2), td:nth-child(2){
+    width:15%;
+}
+
+th:nth-child(3), td:nth-child(3){
+    width:35%;
+}
+
+th:nth-child(4), td:nth-child(4){
+    width:15%;
+}
+
+.form{
+  display:none;
+  position:fixed;
+  top:30%;
+  left:50%;
+  transform:translate(-50%,50%);
+  background:white;
+  padding:15px;
+  border:1px solid black;
+  border-radius:8px;
+}
+
+#taskInput{
+  width: 300px;
+  height: 50px;
+}
+
+#deadlineInput{
+    width: 300px;
+    height: 50px;
+}
+.form input{
+  display:block;
+  margin:10px 0;
+}
+
+#addBtn,#cancelBtn{
+  padding:10px 60px;
+  border:none;
+  background-color:#f1df1a;
+  font-weight:bold;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+.aboutBox{
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:20px;
+border:2px solid black;
+border-radius:10px;
+}
